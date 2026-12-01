@@ -169,8 +169,10 @@
     neovim 
     nnn
     micro
+    mosh
     ranger
     ripgrep
+    tmux
     wget
     yazi
     zellij
