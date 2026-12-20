@@ -161,6 +161,7 @@
   environment.systemPackages = with pkgs; [
     # General tools
     alacritty
+    btop
     duf
     fd
     git
